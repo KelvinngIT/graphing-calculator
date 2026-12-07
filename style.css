@@ -26,6 +26,76 @@ h1 {
   color: #2d3748;
 }
 
+/* Quadratic section */
+.quadratic-box {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.quadratic-box h2 {
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.quadratic-box h2 span {
+  color: #4299e1;
+  font-weight: 600;
+}
+
+.abc-inputs {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.input-group input {
+  width: 90px;
+  padding: 0.6rem 0.7rem;
+  font-size: 1.1rem;
+  border: 2px solid #cbd5e0;
+  border-radius: 8px;
+  text-align: center;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #4299e1;
+}
+
+#plotQuadratic {
+  padding: 0.7rem 1.3rem;
+  background: #48bb78;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#plotQuadratic:hover {
+  background: #38a169;
+}
+
+/* Free formula controls */
 .controls {
   display: flex;
   gap: 0.75rem;
@@ -41,7 +111,6 @@ h1 {
   border: 2px solid #cbd5e0;
   border-radius: 8px;
   outline: none;
-  transition: border-color 0.2s;
 }
 
 #formula:focus {
@@ -102,11 +171,4 @@ button:active {
   color: #718096;
   text-align: center;
   line-height: 1.5;
-}
-
-.hint code {
-  background: #edf2f7;
-  padding: 0.15rem 0.4rem;
-  border-radius: 4px;
-  font-family: monospace;
 }
