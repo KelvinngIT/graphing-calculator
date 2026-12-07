@@ -3,21 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simple Graphing Calculator</title>
+  <title>Graphing Calculator – Quadratic</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
     <h1>Graphing Calculator</h1>
-    
+
+    <!-- Quadratic inputs -->
+    <div class="quadratic-box">
+      <h2>Quadratic: <span>ax² + bx + c</span></h2>
+      <div class="abc-inputs">
+        <div class="input-group">
+          <label>a</label>
+          <input type="number" id="coefA" value="1" step="any" />
+        </div>
+        <div class="input-group">
+          <label>b</label>
+          <input type="number" id="coefB" value="0" step="any" />
+        </div>
+        <div class="input-group">
+          <label>c</label>
+          <input type="number" id="coefC" value="0" step="any" />
+        </div>
+        <button id="plotQuadratic">Plot Quadratic</button>
+      </div>
+    </div>
+
+    <!-- Free formula input -->
     <div class="controls">
       <input 
         type="text" 
         id="formula" 
-        placeholder="Enter formula, e.g. sin(x) or x^2 + 3*x - 1"
-        value="sin(x)"
+        placeholder="Or type any formula, e.g. sin(x) or x^2 + 3*x - 1"
       />
-      <button id="plotBtn">Plot</button>
+      <button id="plotBtn">Plot Formula</button>
       <button id="clearBtn">Clear</button>
     </div>
 
@@ -26,8 +46,8 @@
     </div>
 
     <p class="hint">
-      Supported: +, -, *, /, ^, sin, cos, tan, sqrt, abs, log, exp, pi, e<br>
-      Examples: <code>x^2</code>, <code>sin(x)</code>, <code>x^3 - 2*x</code>, <code>abs(x)</code>
+      Tip: Use the a, b, c boxes for quick quadratic graphs.<br>
+      Supported functions: +, -, *, /, ^, sin, cos, tan, sqrt, abs, log, ln, exp, pi, e
     </p>
   </div>
 
